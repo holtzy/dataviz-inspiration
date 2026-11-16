@@ -6097,6 +6097,20 @@ export const vizList: VizItem[] = [
         luminosity: ["light"],
         interactive: false,
         labels: ["legend", "direct labeling", "comparison", "environment"]
+    },
+    {
+        id: 469,
+        title: "The Shapes of Rivers",
+        date: new Date(2026, 10),
+        author: "Dominic Royé",
+        url: "https://dominicroye.github.io/shapes-of-rivers/",
+        img: { full: "shapes-of-rivers.webp", zoom: "shapes-of-rivers-zoom.webp", chartId: ["line"] },
+        contextDescription: "What do the world's rivers look like when you line them all up? Dominic Royé took 1,294 rivers, aligned them from source to mouth, and turned his popular static piece into an interactive tool to explore them.",
+        chartDescription: "Every river is drawn as a thin translucent line, together forming a glowing drop where a few famous ones are highlighted in white. Try the transition from the world view to the split by continent: I love the animation.",
+        tools: undefined,
+        luminosity: ["dark"],
+        interactive: true,
+        labels: ["animation", "highlight", "interactive controls", "environment"]
     }
 ];
 
