@@ -6111,6 +6111,20 @@ export const vizList: VizItem[] = [
         luminosity: ["dark"],
         interactive: true,
         labels: ["animation", "highlight", "interactive controls", "environment"]
+    },
+    {
+        id: 470,
+        title: "Global Hunger Index",
+        date: new Date(2026, 10),
+        author: "Nils Indreiten",
+        url: "https://jokasan.github.io/global_hunger/",
+        img: { full: "global-hunger-index-ridgeline.webp", zoom: "global-hunger-index-ridgeline-zoom.webp", chartId: ["ridgeline"] },
+        contextDescription: "Has world hunger really receded since 2000? This interactive piece explores the Global Hunger Index, showing that every country rated extremely alarming in 2000 has since left that band.",
+        chartDescription: "A ridgeline of GHI scores per index year, colored by severity band. I love the annotations on top: individual country trajectories weave down through the ridges to their 2026 score. Looks awesome.",
+        tools: undefined,
+        luminosity: ["dark"],
+        interactive: true,
+        labels: ["annotation", "highlight", "color palette"]
     }
 ];
 
