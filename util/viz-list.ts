@@ -6125,6 +6125,34 @@ export const vizList: VizItem[] = [
         luminosity: ["dark"],
         interactive: true,
         labels: ["annotation", "highlight", "color palette"]
+    },
+    {
+        id: 471,
+        title: "Same procedure as every year: Christmas gift searches",
+        date: new Date(2025, 11),
+        author: "Cédric Scherer",
+        url: "https://www.linkedin.com/posts/cedscherer_dataviz-datavisualization-rstats-share-7409535846242136064-JCXQ/",
+        img: { full: "christmas-gift-searches-line.webp", zoom: "christmas-gift-searches-line-zoom.webp", chartId: ["line", "area"] },
+        contextDescription: "Who shops for Christmas gifts at the last minute? Using Google Trends, Cédric Scherer compares searches for gifts for husbands and for wives, and the timing barely changes from one year to the next.",
+        chartDescription: "Two bold average lines over the faint yearly ones, with the area between them filled in the color of whichever term leads. Clean chart, fun topic, everything to get viral. Made with R and ggplot2.",
+        tools: [{ name: "R" }],
+        luminosity: ["light"],
+        interactive: false,
+        labels: ["annotation", "highlight", "typography", "viral"]
+    },
+    {
+        id: 472,
+        title: "Runout",
+        date: new Date(2026, 11),
+        author: "Runout",
+        url: "https://runout.ooo",
+        img: { full: "runout-mixes-network.webp", zoom: "runout-mixes-network-zoom.webp", chartId: ["network"] },
+        contextDescription: "Electronic music mixes are usually just a list of tracks. Runout maps dozens of mixes and their tracks into one explorable universe, revealing the labels and artists they share, and lets you listen as you browse.",
+        chartDescription: "A network where each mix is a node whose tracks branch out in play order, with dashed links to the mixes they share labels or artists with. I love that you can explore and listen to electronic music in such a dataviz way.",
+        tools: undefined,
+        luminosity: ["light"],
+        interactive: true,
+        labels: ["interactive controls", "zoom & pan", "color palette"]
     }
 ];
 
