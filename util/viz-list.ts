@@ -6144,7 +6144,7 @@ export const vizList: VizItem[] = [
         id: 472,
         title: "Runout",
         date: new Date(2026, 11),
-        author: "Runout",
+        author: "Etienne Ledemay",
         url: "https://runout.ooo",
         img: { full: "runout-mixes-network.webp", zoom: "runout-mixes-network-zoom.webp", chartId: ["network"] },
         contextDescription: "Electronic music mixes are usually just a list of tracks. Runout maps dozens of mixes and their tracks into one explorable universe, revealing the labels and artists they share, and lets you listen as you browse.",
