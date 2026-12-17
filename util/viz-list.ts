@@ -6153,6 +6153,20 @@ export const vizList: VizItem[] = [
         luminosity: ["light"],
         interactive: true,
         labels: ["interactive controls", "zoom & pan", "color palette"]
+    },
+    {
+        id: 473,
+        title: "Hospital beds per person in Italy",
+        date: new Date(2026, 11),
+        author: "Aliaksandra Shymanskaya",
+        url: "https://www.linkedin.com/posts/shymanskaya-data-science_30daymapchallenge-30daymapchallenge-day1-share-7529636055751491584-8VIo/",
+        img: { full: "italy-hospital-beds-dot-map.webp", zoom: "italy-hospital-beds-dot-map-zoom.webp", chartId: ["map", "choropleth"] },
+        contextDescription: "How many hospital beds are available across Italy? Made for the Points day of the #30DayMapChallenge, this map compares the number of beds per 1,000 people in each province, revealing large gaps across the country.",
+        chartDescription: "A dot map where each province is filled with a grid of dots, bigger and brighter where there are more beds. I love the clean annotations: just a few callouts naming the extreme provinces, in a dark and minimal style.",
+        tools: undefined,
+        luminosity: ["dark"],
+        interactive: false,
+        labels: ["annotation", "minimalist", "texture"]
     }
 ];
 
